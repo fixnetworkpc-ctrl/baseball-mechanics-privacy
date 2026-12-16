@@ -1,7 +1,7 @@
 # Privacy Policy — Baseball Mechanics
 
 **Effective Date:** June 1, 2026
-**Last Updated:** November 10, 2026
+**Last Updated:** December 16, 2026
 **App Name:** Baseball Mechanics
 **Developer / Data Controller:** Jordan Stotts, developer and operator of Baseball Mechanics
 **Contact:** mechanicssupport@gmail.com
@@ -49,6 +49,19 @@ You select a video from your device and the App extracts still frames at specifi
 The frames are analyzed for body position and movement. They are not used for facial recognition and are not matched against any identity database.
 
 **Please do not capture frames containing people other than the player being analyzed.**
+
+**AI analysis and your permission.** The analysis is done by Claude, an AI service operated by another company, Anthropic, PBC. Starting with version 1.0.13, the App shows you what is sent to Anthropic and asks for your permission before sending anything. If you do not allow it, nothing is sent and videos cannot be analyzed; the rest of the App still works. You can change your choice at any time in Edit Profile > AI Analysis Permission.
+
+What is sent to Anthropic:
+
+- The still images you pick from your video
+- The player's name, as you typed it, and the player's age if you gave it
+- What is being analyzed (hitting, pitching or catching) and the name of each position
+- If you tap Explain It Simply: the strengths and opportunities text from the report
+- If you open a practice plan: its drills, focus areas and age group
+- If you are a recruiter using AI Recruit Assist: the question you type
+
+Your full video, email address and date of birth are not sent to Anthropic. Anthropic does not use this data to train its AI models, and deletes it within 30 days unless the law or its safety rules require longer.
 
 ### 1.4 Analysis and Session History
 
@@ -150,7 +163,7 @@ We do **not**:
 
 | Processor | What it handles | Where |
 |---|---|---|
-| **Anthropic, PBC** — [privacy](https://www.anthropic.com/privacy) | The video frames, for AI analysis. Not retained by Anthropic for training. | US |
+| **Anthropic, PBC** — [privacy](https://www.anthropic.com/privacy) | The video frames, the player's name and age, and the other items listed in Section 1.3, for AI analysis. Not used by Anthropic to train AI models. | US |
 | **Supabase, Inc.** — [privacy](https://supabase.com/privacy) | Our cloud database: your account, profile, analysis history, recruiting, verification and team data, usage and upgrade steps, and technical error reports. | US |
 | **Render Services, Inc.** — [privacy](https://render.com/privacy) | Backend hosting; your requests pass through it. | US |
 | **Vercel Inc.** — [privacy](https://vercel.com/legal/privacy-policy) | Hosting for our website and the web portal; browser requests to them pass through it. | US |
@@ -219,7 +232,7 @@ A guardian may also withdraw consent instantly using the link in the confirmatio
 
 | Data | Retention |
 |---|---|
-| Video frames | Not retained. Discarded as soon as the analysis is generated. |
+| Video frames | Not retained on our servers. Discarded as soon as the analysis is generated. Anthropic deletes what it receives within 30 days unless the law or its safety rules require longer. |
 | Account, profile, analysis history | Kept until you delete your account or ask us to delete it. |
 | Recruiting profile | Kept until you delete it or delete your account. |
 | Verification records | Kept as an audit trail after the profile they describe is edited or removed, because their purpose is to record what was confirmed and when. Deleted with your account on request. |
@@ -251,6 +264,7 @@ No system is perfectly secure, and we cannot guarantee absolute security.
 - **Deletion** — [request account deletion](https://fixnetworkpc-ctrl.github.io/baseball-mechanics-privacy/delete-account), in the app or by email, and we will delete your account and its cloud data. Uninstalling removes the local copy but **not** the cloud copy.
 - **Correction** — edit your profile in the App.
 - **Withdraw marketing consent** — email us; it takes effect immediately.
+- **Stop sharing with the AI provider** — in the App, open Edit Profile > AI Analysis Permission and choose Don't Allow (version 1.0.13 and later).
 - **Control recruiting visibility** — change it or delete the profile in the App at any time (Section 4).
 
 **California residents (CCPA):** you may know what we collect, request deletion, and opt out of sale — **we do not sell personal information** — without being discriminated against for exercising these rights.
