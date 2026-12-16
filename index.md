@@ -167,9 +167,11 @@ We do **not**:
 | **Supabase, Inc.** — [privacy](https://supabase.com/privacy) | Our cloud database: your account, profile, analysis history, recruiting, verification and team data, usage and upgrade steps, and technical error reports. | US |
 | **Render Services, Inc.** — [privacy](https://render.com/privacy) | Backend hosting; your requests pass through it. | US |
 | **Vercel Inc.** — [privacy](https://vercel.com/legal/privacy-policy) | Hosting for our website and the web portal; browser requests to them pass through it. | US |
+| **Upstash, Inc.** — [privacy](https://upstash.com/trust/privacy.pdf) | Team rosters, team scores and join codes; analysis counts and subscription status, used to apply usage limits; and a copy of each finished analysis (text, not images), held for 30 minutes so the App can recover it if your connection drops. | US |
 | **RevenueCat, Inc.** — [privacy](https://www.revenuecat.com/privacy) | Subscription status. No payment details. | US |
 | **Apple / Google** | Payment processing for subscriptions. We never receive your payment details. | US |
-| **Google (Gmail)** — [privacy](https://policies.google.com/privacy) | Delivering results emails, verification links, and notifications of technical error reports. | US |
+| **Brevo** — [privacy](https://www.brevo.com/legal/privacypolicy/) | Delivering sign-in codes, results emails, guardian-consent emails, coach verification links, and notifications to us of technical error reports. | EU |
+| **Google (Gmail)** — [privacy](https://policies.google.com/privacy) | Our support inbox: messages you send us and notifications of technical error reports. Also a backup way to deliver the emails above. | US |
 
 We may also disclose information where required by law, or where necessary to protect the rights, property, or safety of our users or the public.
 
@@ -237,6 +239,7 @@ A guardian may also withdraw consent instantly using the link in the confirmatio
 | Recruiting profile | Kept until you delete it or delete your account. |
 | Verification records | Kept as an audit trail after the profile they describe is edited or removed, because their purpose is to record what was confirmed and when. Deleted with your account on request. |
 | Team data | Kept while the team exists. |
+| Temporary copy of a finished analysis (Upstash) | 30 minutes. |
 | Campaign code | Kept for as long as the account exists. |
 | Local data on your device | Removed when you uninstall the App — **except your sign-in token on iOS**, which the operating system preserves so a reinstall returns you to your own account (Section 1.2). **Cloud data is not removed either** — uninstalling does not delete your account; email us to do that. |
 | Diagnostic reports | Up to 90 days, or until you delete your account, whichever comes first. |
